@@ -1,0 +1,10 @@
+﻿.venv/
+**/venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.zip
+/download-test.mp4
+/failure-test.mp4
+/recovered-demo-video.mp4
